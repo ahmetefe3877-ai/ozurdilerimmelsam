@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Özür Dilerim 💔</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: url("arka.jpg") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .container {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+    }
+    button {
+      font-size: 1.1rem;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+    .yes {
+      background-color: #00c853;
+      color: white;
+    }
+    .yes:hover {
+      background-color: #00e676;
+    }
+    .no {
+      background-color: #d50000;
+      color: white;
+      position: relative;
+    }
+    .no:hover {
+      position: absolute;
+      top: calc(50% - 40px);
+      left: calc(50% + (Math.random() * 200 - 100) + px);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Özür Dilerim 💔</h1>
+    <p>Seni gerçekten kırmak istemedim... Affeder misin?</p>
+    <button class="yes" onclick="alert('Yaşasın! ❤️')">Evet</button>
+    <button class="no" onmouseover="kac(this)">Hayır</button>
+  </div>
+
+  <script>
+    function kac(btn) {
+      const x = Math.random() * (window.innerWidth - btn.clientWidth);
+      const y = Math.random() * (window.innerHeight - btn.clientHeight);
+      btn.style.position = 'absolute';
+      btn.style.left = `${x}px`;
+      btn.style.top = `${y}px`;
+    }
+  </script>
+</body>
+</html>
